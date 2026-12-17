@@ -14,6 +14,8 @@ import StatesDemo from '../../examples/StatesDemo.vue';
 import TriggerDemo from '../../examples/TriggerDemo.vue';
 import WholeDemo from '../../examples/WholeDemo.vue';
 
+import CoverageDemo from './CoverageDemo.vue';
+
 const demos = {
   basic: BasicDemo,
   sizes: SizesDemo,
@@ -26,6 +28,7 @@ const demos = {
   inner: InnerDemo,
   placement: PlacementDemo,
   mobileMode: MobileModeDemo,
+  coverage: CoverageDemo,
 } as const;
 
 const key = new URLSearchParams(window.location.search).get('demo') ?? 'basic';
