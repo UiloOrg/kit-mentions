@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-mentions/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改组件 `<script>` 块的 TSDoc、`src/i18n/*.json` 文案或 `package.json` 的 `uilo` 后运行 `pnpm docs:gen`。
-
 基于多行输入的提及组件，支持多触发字符、候选过滤与查询校验、整块删除、键盘选择、错误/必填状态、自定义插槽与触屏内联列表。
 
 - 分类：表单
