@@ -12,7 +12,6 @@
 基于多行输入的提及组件，支持多触发字符、候选过滤与查询校验、整块删除、键盘选择、错误/必填状态、自定义插槽与触屏内联列表。
 
 - 分类：表单
-- 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-mentions](https://github.com/UiloOrg/kit-mentions)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/mentions](https://uiloorg.github.io/kit/zh-CN/components/mentions)
 

@@ -12,7 +12,6 @@ English | [简体中文](https://github.com/UiloOrg/kit-mentions/blob/main/READM
 Mention input built on a textarea with multiple trigger prefixes, candidate filtering and query validation, whole-token deletion, keyboard selection, invalid/required states, custom slots and a touch inline list.
 
 - Category: Form
-- Since: 0.1.0
 - Repository: [UiloOrg/kit-mentions](https://github.com/UiloOrg/kit-mentions)
 - Documentation: [uiloorg.github.io/kit/components/mentions](https://uiloorg.github.io/kit/components/mentions)
 
