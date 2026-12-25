@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/uilo-kit-lockup-dark.svg" />
-    <img src="./assets/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://uiloorg.github.io/kit/brand/uilo-kit-lockup-dark.svg" />
+    <img src="https://uiloorg.github.io/kit/brand/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
   </picture>
 </p>
 
@@ -883,6 +883,22 @@ const options: MentionsOption[] = [
 | ---------- | --------------------- | ------ | ---------- |
 | `popover?` | `MentionsPopoverPart` | `—`    | 候选面板。 |
 
+#### `OverlayTarget`
+
+浮层挂载目标：元素、选择器或 null（默认 overlay 容器）。
+
+```ts
+HTMLElement | string | null | undefined;
+```
+
+#### `Placement`
+
+旧版方向类型，保留以兼容既有调用。
+
+```ts
+AnchorSide;
+```
+
 #### `MentionsPopoverPart`
 
 内部气泡配置。
@@ -891,3 +907,21 @@ const options: MentionsOption[] = [
 | --------- | ----------------------------- | ------ | ------------ |
 | `props?`  | `Partial<PopoverProps>`       | `—`    | 气泡 props。 |
 | `events?` | `EventHandlers<PopoverEmits>` | `—`    | 气泡事件。   |
+
+#### `AnchorSide`
+
+浮层相对触发元素的方向。
+
+```ts
+'top' | 'bottom' | 'left' | 'right';
+```
+
+#### `EventHandlers`
+
+事件处理器映射：把 emits 声明转换为同名处理函数的可选集合。
+
+```ts
+{
+  [K in keyof E]?: (...args: E[K] extends unknown[] ? E[K] : never) => void;
+}
+```

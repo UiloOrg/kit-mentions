@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-mentions",
   "version": "1.0.0",
-  "description": "Uilo base-vue UMentions 提及输入组件",
+  "description": "UMentions mention input component for Uilo base-vue",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

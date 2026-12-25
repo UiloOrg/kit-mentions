@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/uilo-kit-lockup-dark.svg" />
-    <img src="./assets/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://uiloorg.github.io/kit/brand/uilo-kit-lockup-dark.svg" />
+    <img src="https://uiloorg.github.io/kit/brand/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
   </picture>
 </p>
 
@@ -889,6 +889,22 @@ Internal component configuration.
 | ---------- | --------------------- | ------- | ---------------- |
 | `popover?` | `MentionsPopoverPart` | `—`     | Candidate panel. |
 
+#### `OverlayTarget`
+
+Overlay target: element, selector, or null for the default overlay container.
+
+```ts
+HTMLElement | string | null | undefined;
+```
+
+#### `Placement`
+
+Legacy side type kept for compatibility.
+
+```ts
+AnchorSide;
+```
+
 #### `MentionsPopoverPart`
 
 Internal popover configuration.
@@ -897,3 +913,19 @@ Internal popover configuration.
 | --------- | ----------------------------- | ------- | --------------- |
 | `props?`  | `Partial<PopoverProps>`       | `—`     | Popover props.  |
 | `events?` | `EventHandlers<PopoverEmits>` | `—`     | Popover events. |
+
+#### `AnchorSide`
+
+Side of the floating layer relative to its trigger.
+
+```ts
+'top' | 'bottom' | 'left' | 'right';
+```
+
+#### `EventHandlers`
+
+```ts
+{
+  [K in keyof E]?: (...args: E[K] extends unknown[] ? E[K] : never) => void;
+}
+```
